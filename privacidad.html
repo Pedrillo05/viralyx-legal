@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Política de privacidad · Viralyx</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background:#0d1117; color:#e6edf3; margin:0; padding:48px 20px; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:26px; margin-bottom:4px; }
+  .sub { color:#8b949e; font-size:14px; margin-bottom:32px; }
+  h2 { font-size:17px; margin-top:32px; color:#3fb950; }
+  li { margin:6px 0; }
+  .box { background:#161b22; border:1px solid #2d333b; border-radius:10px; padding:16px 18px; margin:20px 0; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin-top:12px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid #2d333b; vertical-align:top; }
+  th { color:#8b949e; font-weight:600; }
+  footer { color:#8b949e; font-size:13px; margin-top:40px; border-top:1px solid #2d333b; padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad</h1>
+  <div class="sub">Viralyx · Video Analytics — última actualización: 5 de diciembre de 2026</div>
+
+  <p>Esta política explica qué información maneja <strong>Viralyx (Video Analytics)</strong> y
+  cómo la protege. La herramienta funciona <strong>localmente en tu equipo</strong>: no tiene
+  servidor propio ni envía tu información a terceros.</p>
+
+  <div class="box">
+    <strong>En resumen:</strong>
+    <p style="margin:8px 0 0">Tus datos se quedan en tu ordenador. No vendemos nada, no usamos
+    cookies de seguimiento y no hay cuentas de usuario.</p>
+  </div>
+
+  <h2>1. Qué datos se tratan</h2>
+  <table>
+    <tr><th>Dato</th><th>Origen</th><th>Dónde se guarda</th></tr>
+    <tr><td>Tokens y claves de API (YouTube, TikTok, Meta)</td><td>Los proporcionas tú al conectar cada plataforma</td><td>Archivo local <code>.env</code> en tu equipo</td></tr>
+    <tr><td>Métricas de tus videos (vistas, alcance, reacciones, ingresos)</td><td>APIs oficiales de cada plataforma y exports que tú subes</td><td>Base de datos local (SQLite)</td></tr>
+    <tr><td>Datos de la cuenta (nombre, identificador)</td><td>APIs de las plataformas</td><td>Base de datos local</td></tr>
+  </table>
+
+  <h2>2. Con qué finalidad</h2>
+  <ul>
+    <li>Mostrar tus estadísticas en el panel y en la extensión del navegador.</li>
+    <li>Calcular puntuaciones de monetización y sugerencias de mejora.</li>
+    <li>Comparar la evolución de tus publicaciones a lo largo del tiempo.</li>
+  </ul>
+
+  <h2>3. Con quién se comparte</h2>
+  <p><strong>No se comparte con nadie.</strong> No hay analítica de terceros, publicidad ni
+  venta de datos. Las únicas comunicaciones de red son las peticiones que tu propio equipo
+  realiza a:</p>
+  <ul>
+    <li>Las APIs de Google (YouTube), TikTok y Meta (Instagram/Facebook) para leer tus datos.</li>
+    <li>Tu servidor local (<code>localhost:4000</code>), que es donde corre la aplicación.</li>
+  </ul>
+
+  <h2>4. Seguridad</h2>
+  <ul>
+    <li>Las credenciales se guardan en un archivo local que no se incluye en ninguna copia
+        compartida del proyecto.</li>
+    <li>Las conexiones a las plataformas usan HTTPS y tokens con caducidad y renovación.</li>
+    <li>La extensión del navegador solo tiene permiso para leer <code>localhost:4000</code>;
+        no inyecta código en las redes sociales.</li>
+  </ul>
+
+  <h2>5. Tus derechos</h2>
+  <p>Puedes eliminar todos tus datos en cualquier momento ejecutando <code>npm run reset</code>
+  (borra la base de datos local) y revocando los tokens desde los ajustes de cada plataforma
+  (Google, TikTok y Meta). No hay datos que solicitar, ya que no se almacenan en ningún servicio externo.</p>
+
+  <h2>6. Servicios de terceros</h2>
+  <p>Al conectar una plataforma aceptas sus propias políticas de privacidad:
+  <a href="https://policies.google.com/privacy" style="color:#58a6ff">Google/YouTube</a>,
+  <a href="https://www.tiktok.com/legal/privacy-policy" style="color:#58a6ff">TikTok</a> y
+  <a href="https://www.facebook.com/privacy/policy/" style="color:#58a6ff">Meta</a>.</p>
+
+  <h2>7. Menores de edad</h2>
+  <p>La herramienta no está dirigida a menores de 13 años y no recopila conscientemente
+  información de ellos.</p>
+
+  <h2>8. Cambios en esta política</h2>
+  <p>Cualquier cambio se reflejará en la fecha de actualización indicada al inicio.</p>
+
+  <h2>9. Contacto</h2>
+  <p>Para cualquier consulta sobre privacidad, abre un issue en el repositorio del proyecto o
+  escribe al correo asociado a la cuenta de desarrollador.</p>
+
+  <footer>Viralyx · Video Analytics — documento generado para la configuración de la app en TikTok for Developers.</footer>
+</main>
+</body>
+</html>
